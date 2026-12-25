@@ -9,7 +9,7 @@ A repository hosting CloudStream (`.cs3`) and Nuvio (`.js`) provider indexes.
 ### 1. CloudStream (`repo.json`)
 Paste this URL into **CloudStream → Settings → Extensions → Add Repository**:
 ```text
-https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/repo.json
+https://raw.githubusercontent.com/chitnadu-web/Telugu-CloudStream-Repo/main/repo.json
 ```
 
 ### 2. Nuvio (`nuvio/manifest.json`)
