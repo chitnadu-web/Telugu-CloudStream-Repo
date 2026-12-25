@@ -211,28 +211,6 @@
       ]
     },
     {
-      "id": "ls2allanimes",
-      "name": "LS2AllAnimes",
-      "description": "Multi-language Anime & Animated Movies in Hindi, Tamil, Telugu, Malayalam, English & Japanese",
-      "version": "1.0.0",
-      "author": "Chole Bhature",
-      "supportedTypes": [
-        "anime",
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/ls2allanimes.js",
-      "enabled": true,
-      "formats": [
-        "mkv",
-        "mp4"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=ls2allanimes.fun&sz=128",
-      "contentLanguage": [
-        "te"
-      ]
-    },
-    {
       "id": "einthusan",
       "name": "Einthusan",
       "description": "Premium South Asian movies in HD (Hindi, Tamil, Telugu, Malayalam, etc.)",
@@ -350,48 +328,6 @@
       "enabled": true,
       "formats": [
         "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "te"
-      ]
-    },
-    {
-      "id": "nuvibox",
-      "name": "Nuvibox",
-      "description": "Nuvibox Telugu audio only streaming provider",
-      "version": "1.0.0",
-      "author": "Tarun",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvibox.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "te"
-      ]
-    },
-    {
-      "id": "comet",
-      "name": "Comet",
-      "description": "Comet Telugu audio only streaming provider",
-      "version": "1.0.0",
-      "author": "Tarun",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/comet.js",
-      "enabled": true,
-      "formats": [
-        "mkv",
         "mp4"
       ],
       "logo": "",
