@@ -1,0 +1,42 @@
+name: Validate repository
+on:
+  push:
+    branches: [main, "repair/**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate JSON and manifest references
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for p in [Path("repo.json"), Path("plugins.json"), Path("nuvio/manifest.json"), Path("stremio/addons.json")]:
+              json.loads(p.read_text(encoding="utf-8-sig"))
+              print("Valid JSON:", p)
+          manifest = json.loads(Path("nuvio/manifest.json").read_text())
+          for scraper in manifest.get("scrapers", []):
+              path = Path("nuvio") / scraper["filename"]
+              assert path.is_file(), f"Missing scraper: {path}"
+          print("All Nuvio scraper references exist.")
+          PY
+      - name: Validate CloudStream metadata shape
+        run: |
+          python - <<'PY'
+          import json
+          items=json.load(open("plugins.json", encoding="utf-8"))
+          names=[x["internalName"] for x in items]
+          assert len(names)==len(set(names)), "Duplicate internalName"
+          for x in items:
+              assert x["url"].endswith(".cs3"), x["internalName"]
+              assert x["fileHash"].startswith("sha256-"), x["internalName"]
+              assert int(x["fileSize"]) > 0, x["internalName"]
+          print(f"Validated {len(items)} CloudStream entries.")
+          PY
