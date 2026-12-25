@@ -1,9 +1,9 @@
-﻿{
-    "name":  "Telugu Repo",
-    "iconUrl":  "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/RepoIcon.png",
-    "description":  "Telugu movies, series and anime providers",
-    "manifestVersion":  1,
-    "pluginLists":  [
-                        "https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/plugins.json"
-                    ]
+{
+    "name": "Telugu Repo",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/RepoIcon.png",
+    "description": "Telugu movies, series and anime providers",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/chitnadu-web/Telugu-CloudStream-Repo/main/plugins.json"
+    ]
 }
